@@ -1,0 +1,11 @@
+Include: peace.txt
+VSTPlugin: Library "C:\Program Files\VSTPlugins\ReaPlugs\reaxcomp-standalone.dll" ChunkData "OAAAAAQAAAAAAAAAAMBiQAAAAAAAAPA/3x4kgJMIdz8AAAAAAAAkQAAAAAAAABhABQAAAHgAAAAAAAAAEAAAAAAAAAAAwJJAAAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAAAAADAAAAMgAAAAAAAAAQAAAAAAAAAACIs0AAAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAAAAAAEAAAAeAAAAAAAAABAAAAAAAAAAAHDXQAAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAQAAAB4AAAAAAAAAEAAAAAEAAAABAAAAAAAAAAAA8D8AAAAA"
+VSTPlugin: Library "C:\Program Files\VSTPlugins\ReaPlugs\reacomp-standalone.dll" Thresh 0.01 Hipass 0.0075 Attack 0.002 Release 0.03 Ratio 0.0909091 Pre-comp 0 resvd 0 Lowpass 1 SignIn 0 AudIn 0 Dry 1 Wet 3.98107 AutoMkUp 0 PreviewF 0 "RMS size" 0.005 Knee 0.25 AutoRel 0 ClsAttk 1 AntiAls 0
+# previous (softer) ReaXcomp:
+# VSTPlugin: Library "C:\Program Files\VSTPlugins\ReaPlugs\reaxcomp-standalone.dll" ChunkData "OAAAAAQAAAAAAAAAAMBiQAAAAAAAAPA/czqgTtwwoD8AAAAAAAAYQAAAAAAAABhABQAAAHgAAAAAAAAAEAAAAAAAAAAAwJJABCb8+I4k9D/5qfjDCiewPwAAAAAAAAhAAAAAAAAAGEADAAAAKAAAAAAAAAAQAAAAAAAAAACIs0AQbuj3wJn2P18DC6O1VbQ/AAAAAAAAEEAAAAAAAAAYQAEAAAAeAAAAAAAAABAAAAAAAAAAAHDXQAAAAAAAAPA/+an4wwonsD8AAAAAAAAQQAAAAAAAABhAAQAAAB4AAAAAAAAAEAAAAAEAAAABAAAAAAAAAAAA8D8AAAAA"
+VSTPlugin: Library "C:\Program Files\VSTPlugins\LoudMax64.dll" Thresh 0.466667 Output 0.466667 "Fader Link" 0 "ISP Detection" 0 "Large GUI" 0
+# VSTPlugin: Library "C:\Program Files\VSTPlugins\FREE87 FR-COMP(x64).dll" Attack 0 MakeUp 0.41 Limiter 1 Release 0 Thrshld 0.49
+# VSTPlugin: Library "C:\Program Files\VSTPlugins\FREE87 FR-LIMIT(x64).dll" Slow 0 Thrshld 0.395
+# VSTPlugin: Library "C:\Program Files\VSTPlugins\LoudMax64.dll" Thresh 0.125 Output 0.288636 "Fader Link" 0 "ISP Detection" 0 "Large GUI" 0
+# VSTPlugin: Library "C:\Program Files\VSTPlugins\ReaPlugs\reacomp-standalone.dll" Attack 0.04 Hipass 0 Thresh 0.0302942 Release 0.02 Ratio 0.040404 Pre-comp 0 resvd 0 Lowpass 1 SignIn 0 AudIn 0 Dry 3.16228e-08 Wet 1.21833 PreviewF 0 AutoMkUp 0 "RMS size" 0.005 Knee 0 AutoRel 0 ClsAttk 1 AntiAls 0
+# VSTPlugin: Library "C:\Program Files\VSTPlugins\ReaPlugs\DD Compressor.dll" Bypass 0 External 0 Listen 0 Trim 0.5 "Low Cut" 0.21 Input 0.5 Thresh 0 Ratio 0.58 Attack 0 Release 0 Makeup 1 Mix 1

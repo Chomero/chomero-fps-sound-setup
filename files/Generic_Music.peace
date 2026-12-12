@@ -1,0 +1,41 @@
+[Commands]
+[Frequencies]
+Frequency1=1000
+[Gains]
+Gain1=0
+[Qualities]
+Quality1=1
+[Filters]
+[General]
+Configuration Icon=3
+PreAmp=0
+[Speakers]
+SpeakerId0=0
+SpeakerTargets0=all
+SpeakerName0=All
+SpeakerId1=1
+SpeakerTargets1=L
+SpeakerName1=Left
+SpeakerId2=2
+SpeakerTargets2=R
+SpeakerName2=Right
+SpeakerId3=3
+SpeakerTargets3=C
+SpeakerName3=Center
+SpeakerId4=4
+SpeakerTargets4=SUB
+SpeakerName4=Subwoofer
+SpeakerId5=5
+SpeakerTargets5=RL
+SpeakerName5=Left rear
+SpeakerId6=6
+SpeakerTargets6=RR
+SpeakerName6=Right rear
+SpeakerId7=7
+SpeakerTargets7=SL
+SpeakerName7=Left side
+SpeakerId8=8
+SpeakerTargets8=SR
+SpeakerName8=Right side
+[Configuration]
+HotKey=2

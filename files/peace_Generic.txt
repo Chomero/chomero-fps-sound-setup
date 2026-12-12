@@ -1,0 +1,6 @@
+Device: all
+Channel: all
+Preamp: -3 dB
+Filter 1: ON PK Fc 2000 Hz Gain 3 dB Q 0.8
+Filter 2: ON LSC Fc 120 Hz Gain -4 dB Q 0.7
+Include: FPS_chain.txt

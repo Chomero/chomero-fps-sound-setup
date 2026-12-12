@@ -1,0 +1,42 @@
+﻿Chomero FPS Sound Setup
+=======================
+
+วิธีใช้ (เครื่องใหม่ / เครื่องเพื่อน)
+1) ดับเบิลคลิก "Chomero FPS Sound Setup.exe" แล้วกด Yes ที่หน้าต่างขอสิทธิ์ (UAC)
+2) ตอบคำถาม: ใช้หูฟัง FiiO JD10 ไหม (Yes = ค่า JD10, No = ค่ากลางสำหรับหูฟังรุ่นอื่น)
+3) หน้าติดตั้งของแต่ละโปรแกรมจะเด้งขึ้นมาทีละตัว กด Next / I Agree ไปตามปกติ
+   - Equalizer APO: ในหน้า Configurator ให้ติ๊กอุปกรณ์ที่เสียบหูฟัง แล้วกด OK
+   - ReaPlugs: ไม่ต้องเปลี่ยนโฟลเดอร์ติดตั้ง
+   - Peace: ถ้าถาม "Overwrite config.txt?" ให้กด Yes
+4) ตั้งค่าเสียง Windows ตามที่ตัวติดตั้งบอก (48000 Hz, ปิด exclusive, ปิด enhancements, Spatial sound = Off)
+5) รีสตาร์ทเครื่อง 1 ครั้ง (ถ้าเพิ่งติดตั้ง Equalizer APO ครั้งแรก)
+
+ต้องต่อเน็ตตอนติดตั้ง: โปรแกรมทุกตัวโหลดจากเว็บทางการ
+  Equalizer APO  https://sourceforge.net/projects/equalizerapo/
+  Peace          https://sourceforge.net/projects/peace-equalizer-apo-extension/
+  ReaPlugs       https://www.reaper.fm/reaplugs/
+  LoudMax        https://loudmax.blogspot.com/
+ถ้าตัวไหนโหลดไม่ได้ ตัวติดตั้งจะเปิดหน้าเว็บนั้นให้โหลดเอง แล้วเปิดตัวติดตั้งนี้ซ้ำได้ (ตัวที่มีแล้วจะข้ามให้)
+
+สลับโหมด (ต้องเปิด Peace ไว้ที่ถาดล่างขวา)
+  Ctrl + Alt + 1 = โหมดเกม     (ไอคอน Peace สีแดง)
+  Ctrl + Alt + 2 = โหมดฟังเพลง (ไอคอน Peace สีเขียว)
+ให้ Peace เปิดเองตอนเปิดเครื่อง: Peace > Settings > Startup
+
+ถ้า Windows ขึ้น "Windows protected your PC"
+  ไฟล์นี้ไม่มีลายเซ็นดิจิทัล ให้กด More info > Run anyway
+ถ้าแอนตี้ไวรัสบล็อก exe
+  ใช้ไฟล์ "Setup (ถ้า exe ถูกบล็อก).cmd" แทน ทำงานเหมือนกันทุกอย่าง (ต้องอยู่คู่กับโฟลเดอร์ files)
+
+ค่าเดิมของเครื่องที่ติดตั้ง ถูกสำรองไว้ที่
+  C:\Program Files\EqualizerAPO\config\backup_before_ChomeroSetup_<วันที่เวลา>
+
+ถ้าจูนค่าใหม่แล้วอยากอัปเดตตัวติดตั้ง
+  1) ก๊อปไฟล์ที่แก้แล้ว (เช่น FPS_chain.txt, JD10_FPS_Soft.peace) จาก C:\Program Files\EqualizerAPO\config มาทับในโฟลเดอร์ files
+  2) ดับเบิลคลิก _build\build.cmd  จะได้ exe ตัวใหม่
+เปลี่ยนโลโก้: เอารูปใหม่มาทับ logo.png (ไฟล์ .png) แล้วกด _build\build.cmd
+
+ข้อควรรู้
+  - ค่า JD10 จูนมาสำหรับ FiiO JD10 (3.5 มม.) โดยเฉพาะ หูฟังรุ่นอื่นให้ตอบ No
+  - หูฟังรุ่นอื่นอยากได้ EQ เฉพาะรุ่น: ใน Peace กดปุ่ม AutoEQ เลือกรุ่นหูฟัง
+    แล้วเปิด Commands ใส่บรรทัด  Include: FPS_chain.txt  ในช่องล่างสุด แล้ว Save

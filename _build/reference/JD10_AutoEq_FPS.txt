@@ -1,0 +1,15 @@
+# FiiO JD10 (3.5 mm) -> Harman in-ear 2019 (AutoEq, Jaytiss measurement)
+# + a mild 3 kHz lift for footsteps (Filter 11). Turn Filter 11 OFF for music/movies.
+# Import into Peace (Import button) or paste into Equalizer APO config.
+Preamp: -7.5 dB
+Filter 1: ON LSC Fc 105 Hz Gain 5.4 dB Q 0.70
+Filter 2: ON PK Fc 60 Hz Gain -7.0 dB Q 0.27
+Filter 3: ON PK Fc 6818 Hz Gain 8.7 dB Q 1.27
+Filter 4: ON PK Fc 774 Hz Gain 4.3 dB Q 0.67
+Filter 5: ON PK Fc 2789 Hz Gain -3.6 dB Q 0.33
+Filter 6: ON HSC Fc 10000 Hz Gain 1.8 dB Q 0.70
+Filter 7: ON PK Fc 4259 Hz Gain -3.8 dB Q 5.78
+Filter 8: ON PK Fc 3187 Hz Gain 2.6 dB Q 3.80
+Filter 9: ON PK Fc 2288 Hz Gain -1.2 dB Q 4.00
+Filter 10: ON PK Fc 5504 Hz Gain 1.3 dB Q 5.38
+Filter 11: ON PK Fc 3000 Hz Gain 3.0 dB Q 0.90
